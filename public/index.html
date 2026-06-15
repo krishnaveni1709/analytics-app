@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Analytics Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="top">
+      <div class="title">
+        <h1>Analytics Dashboard</h1>
+        <p class="subtitle">Live events, counts and recent activity</p>
+      </div>
+      <div class="controls">
+        <button id="send-click" class="btn btn-primary">Send Click</button>
+        <button id="send-view" class="btn btn-secondary">Send View</button>
+        <button id="seed-demo" class="btn btn-ghost">Generate Demo Data</button>
+        <span id="status" class="status"></span>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="cards">
+        <div class="card">
+          <div class="card-title">Total Events</div>
+          <div id="total" class="card-value">0</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Unique Types</div>
+          <div id="types" class="card-value">0</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Recent</div>
+          <div id="recent-count" class="card-value">0</div>
+        </div>
+      </section>
+
+      <section class="layout">
+        <div class="chart-panel">
+          <canvas id="chart"></canvas>
+        </div>
+        <div class="list-panel">
+          <h3>Recent Events</h3>
+          <div id="empty" class="empty">No events yet — use buttons or generate demo data.</div>
+          <table id="events-table" class="events" aria-live="polite">
+            <thead><tr><th>Time</th><th>Type</th><th>Details</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">Simple demo analytics — events are stored in memory.</footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

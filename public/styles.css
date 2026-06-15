@@ -1,0 +1,30 @@
+:root{
+  --bg:#0f1724; --card:#0b1220; --muted:#9aa6b2; --accent:#4f46e5; --accent-2:#06b6d4; --glass: rgba(255,255,255,0.03);
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:linear-gradient(180deg,#071029 0%, #07172b 100%); color:#e6eef6}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 28px;border-bottom:1px solid rgba(255,255,255,0.03)}
+.title h1{margin:0;font-size:20px}
+.subtitle{margin:0;color:var(--muted);font-size:13px}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{padding:8px 12px;border-radius:8px;border:1px solid transparent;cursor:pointer;font-weight:600}
+.btn-primary{background:linear-gradient(90deg,var(--accent),#6d28d9);color:white}
+.btn-secondary{background:linear-gradient(90deg,var(--accent-2),#06b6d4);color:#052023}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+.status{margin-left:8px;color:var(--muted);font-size:13px}
+.container{padding:20px 28px}
+.cards{display:flex;gap:12px;margin-bottom:18px}
+.card{flex:1;background:var(--card);padding:14px;border-radius:12px;box-shadow:0 4px 18px rgba(2,6,23,0.5)}
+.card-title{font-size:12px;color:var(--muted)}
+.card-value{font-size:22px;font-weight:700;margin-top:6px}
+.layout{display:grid;grid-template-columns:1fr 320px;gap:18px}
+.chart-panel{background:var(--glass);padding:14px;border-radius:12px}
+.list-panel{background:var(--card);padding:12px;border-radius:12px}
+.list-panel h3{margin:0 0 8px 0}
+.events{width:100%;border-collapse:collapse;font-size:13px}
+.events thead th{text-align:left;color:var(--muted);padding:8px 6px;border-bottom:1px solid rgba(255,255,255,0.03)}
+.events tbody td{padding:8px 6px;border-bottom:1px dashed rgba(255,255,255,0.02)}
+.empty{color:var(--muted);padding:10px 6px}
+.footer{padding:12px 28px;color:var(--muted);font-size:13px;border-top:1px solid rgba(255,255,255,0.02)}
+
+@media (max-width:900px){.layout{grid-template-columns:1fr}.cards{flex-direction:column}}
